@@ -1,7 +1,7 @@
 // Incoming Celo Governance Proposals (CGPs)
 // Source: https://github.com/celo-org/governance/tree/main/CGPs
 // Mondo: https://mondo.celo.org/
-// Last updated: 2026-12-05T06:24:15.831Z
+// Last updated: 2026-12-06T06:09:11.138Z
 
 export const incomingProposals = [
   {
