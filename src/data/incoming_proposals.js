@@ -1,14 +1,14 @@
 // Incoming Celo Governance Proposals (CGPs)
 // Source: https://github.com/celo-org/governance/tree/main/CGPs
 // Mondo: https://mondo.celo.org/
-// Last updated: 2026-12-15T18:38:53.359Z
+// Last updated: 2026-12-16T11:11:50.199Z
 
 export const incomingProposals = [
   {
     "id": "cgp-0258",
     "title": "",
-    "status": "DRAFT",
-    "proposer": "'Paul Lange (@palango)'",
+    "status": "PROPOSED",
+    "proposer": "Paul Lange (@palango)",
     "dateSubmitted": "2026-11-23",
     "fundingRequested": {
       "amount": 0,
@@ -16,7 +16,7 @@ export const incomingProposals = [
       "usdEquivalent": null,
       "note": "Non Funding Proposal"
     },
-    "summary": "https://forum.celo.org/t/temperature-check-a-dynamic-minimum-base-fee-floor-anchored-to-a-usd-target/14366 governance-proposal-id: date-executed: ---  > **This is a temperature check.** It contains no on-chain transactions. A \"Yes\" vote signals support for moving forward with a dynamic minimum base fee floor anchored to a USD target, as described below; a \"No\" vote signals opposition; an \"Abstain\"",
+    "summary": "https://forum.celo.org/t/temperature-check-a-dynamic-minimum-base-fee-floor-anchored-to-a-usd-target/14366 governance-proposal-id: 319 date-executed: null --- > **This is a temperature check.** It contains no on-chain transactions. A \"Yes\" vote signals support for moving forward with a dynamic minimum base fee floor anchored to a USD target, as described below; a \"No\" vote signals opposition; an \"",
     "githubUrl": "https://github.com/celo-org/governance/blob/main/CGPs/cgp-0258.md",
     "mondoUrl": null
   },
